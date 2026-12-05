@@ -40,16 +40,16 @@
 
 | Framework | Runtime | Status | Build | Artifact | Startup median | Startup P95 | Memory median | HTTP avg | HTTP P95 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| Http4k | jvm | success | 48728 ms | 10.40 MB | 845 ms | 889 ms | 111.71 MB | 0.894 ms | 1.098 ms |
-| Http4k | native | success | 125216 ms | 36.63 MB | 24 ms | 28 ms | 52.32 MB | 0.395 ms | 0.497 ms |
-| Ktor | jvm | success | 48853 ms | 15.73 MB | 658 ms | 662 ms | 108.11 MB | 1.621 ms | 2.024 ms |
-| Ktor | native | success | 166455 ms | 48.00 MB | 15 ms | 34 ms | 41.20 MB | 0.513 ms | 0.612 ms |
-| Quarkus | jvm | success | 50170 ms | 19.03 MB | 638 ms | 808 ms | 122.73 MB | 0.909 ms | 1.185 ms |
-| Quarkus | native | failed | **FAILED** | **FAILED** | **FAILED** | **FAILED** | **FAILED** | **FAILED** | **FAILED** |
-| Spring | jvm | success | 65261 ms | 44.60 MB | 2405 ms | 2724 ms | 201.39 MB | 2.158 ms | 2.699 ms |
-| Spring | native | success | 232517 ms | 135.19 MB | 79 ms | 90 ms | 120.37 MB | 0.475 ms | 0.869 ms |
+| Http4k | jvm | success | 48573 ms | 10.40 MB | 833 ms | 908 ms | 110.91 MB | 1.021 ms | 1.432 ms |
+| Http4k | native | success | 129046 ms | 36.63 MB | 27 ms | 42 ms | 52.52 MB | 0.299 ms | 0.344 ms |
+| Ktor | jvm | success | 56611 ms | 15.73 MB | 833 ms | 854 ms | 107.80 MB | 1.922 ms | 2.658 ms |
+| Ktor | native | success | 93508 ms | 48.00 MB | 10 ms | 25 ms | 41.55 MB | 0.304 ms | 0.346 ms |
+| Quarkus | jvm | success | 57265 ms | 21.16 MB | 966 ms | 1254 ms | 130.70 MB | 1.782 ms | 2.157 ms |
+| Quarkus | native | success | 216780 ms | 56.63 MB | 32 ms | 46 ms | 55.23 MB | 0.383 ms | 0.455 ms |
+| Spring | jvm | success | 74341 ms | 44.60 MB | 3039 ms | 3293 ms | 199.40 MB | 1.899 ms | 2.481 ms |
+| Spring | native | success | 296651 ms | 135.19 MB | 85 ms | 97 ms | 120.86 MB | 0.379 ms | 0.455 ms |
 
-Benchmark run: [#43](https://github.com/Tait1337/web-framework-startup-comparison/actions/runs/47525853161) on commit `70b788c`; the Quarkus native build failed, so that row has no measurements.
+Benchmark run: [#44](https://github.com/Tait1337/web-framework-startup-comparison/actions/runs/47527606112) on commit `4e641f4`.
 
  ## Sample Applications
 
