@@ -1,7 +1,7 @@
 plugins {
-	id("io.quarkus") version "3.39.5"
-		kotlin("plugin.allopen") version "2.4.20"
-		kotlin("jvm") version "2.4.20"
+	id("io.quarkus") version "4.0.1"
+		kotlin("plugin.allopen") version "2.4.21"
+		kotlin("jvm") version "2.4.21"
 }
 
 group = "com.example"
@@ -15,7 +15,7 @@ kotlin {
 }
 
 dependencies {
-	implementation(enforcedPlatform("io.quarkus:quarkus-universe-bom:3.39.5"))
+	implementation(enforcedPlatform("io.quarkus.platform:quarkus-bom:4.0.1"))
 	implementation("io.quarkus:quarkus-arc")
 	implementation("io.quarkus:quarkus-rest")
 	implementation("jakarta.ws.rs:jakarta.ws.rs-api:4.0.0")

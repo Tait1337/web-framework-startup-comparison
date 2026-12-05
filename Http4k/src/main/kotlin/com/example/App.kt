@@ -2,7 +2,7 @@ package com.example
 
 import org.http4k.server.ApacheServer
 import org.http4k.server.asServer
-import mu.KotlinLogging
+import io.github.oshai.kotlinlogging.KotlinLogging
 
 private val LOGGER = KotlinLogging.logger {}
 

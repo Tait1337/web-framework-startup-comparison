@@ -1,6 +1,6 @@
 plugins {
     application
-    kotlin("jvm") version "2.4.20"
+    kotlin("jvm") version "2.4.21"
     id("com.gradleup.shadow") version "9.6.1"
 }
 
@@ -21,12 +21,12 @@ kotlin {
 dependencies {
     implementation(kotlin("stdlib-jdk8"))
     implementation(kotlin("reflect"))
-    implementation(platform("org.http4k:http4k-bom:6.60.0.0"))
+    implementation(platform("org.http4k:http4k-bom:6.61.0.0"))
     implementation("org.http4k:http4k-core")
-    implementation("org.http4k", "http4k-server-apache", "6.60.0.0")
-    implementation("org.http4k", "http4k-format-jackson", "6.60.0.0")
-    implementation("io.github.microutils", "kotlin-logging", "2.1.23")
-    implementation("org.slf4j", "slf4j-simple", "2.0.19")
+    implementation("org.http4k", "http4k-server-apache", "6.61.0.0")
+    implementation("org.http4k", "http4k-format-jackson", "6.61.0.0")
+    implementation("io.github.oshai:kotlin-logging-jvm:8.0.7")
+    implementation("org.slf4j", "slf4j-simple", "2.0.20")
 
 }
 
