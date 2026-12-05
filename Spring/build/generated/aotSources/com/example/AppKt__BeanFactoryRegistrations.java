@@ -1,0 +1,203 @@
+package com.example;
+
+import org.springframework.aop.framework.ProxyConfig__BeanDefinitions;
+import org.springframework.aop.framework.autoproxy.InfrastructureAdvisorAutoProxyCreator__BeanDefinitions;
+import org.springframework.aot.generate.Generated;
+import org.springframework.beans.factory.support.DefaultListableBeanFactory;
+import org.springframework.boot.autoconfigure.AutoConfigurationPackages__BeanDefinitions;
+import org.springframework.boot.autoconfigure.aop.AopAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.context.LifecycleProperties__BeanDefinitions;
+import org.springframework.boot.autoconfigure.context.MessageSourceAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.context.MessageSourceProperties__BeanDefinitions;
+import org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.info.ProjectInfoProperties__BeanDefinitions;
+import org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.ssl.SslProperties__BeanDefinitions;
+import org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.task.TaskExecutionProperties__BeanDefinitions;
+import org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations__BeanDefinitions;
+import org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations__BeanDefinitions;
+import org.springframework.boot.autoconfigure.task.TaskSchedulingProperties__BeanDefinitions;
+import org.springframework.boot.autoconfigure.web.WebProperties__BeanDefinitions;
+import org.springframework.boot.context.properties.BoundConfigurationProperties__BeanDefinitions;
+import org.springframework.boot.context.properties.ConfigurationPropertiesBinder__BeanDefinitions;
+import org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor__BeanDefinitions;
+import org.springframework.boot.http.codec.autoconfigure.CodecsAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.http.codec.autoconfigure.HttpCodecsProperties__BeanDefinitions;
+import org.springframework.boot.jackson.JacksonMixinModuleEntries__BeanDefinitions;
+import org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.jackson.autoconfigure.JacksonProperties__BeanDefinitions;
+import org.springframework.boot.netty.autoconfigure.NettyAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.netty.autoconfigure.NettyProperties__BeanDefinitions;
+import org.springframework.boot.reactor.autoconfigure.ReactorAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.reactor.autoconfigure.ReactorProperties__BeanDefinitions;
+import org.springframework.boot.reactor.netty.autoconfigure.NettyReactiveWebServerAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.reactor.netty.autoconfigure.NettyServerProperties__BeanDefinitions;
+import org.springframework.boot.reactor.netty.autoconfigure.ReactorNettyConfigurations__BeanDefinitions;
+import org.springframework.boot.reactor.netty.autoconfigure.ReactorNettyProperties__BeanDefinitions;
+import org.springframework.boot.validation.beanvalidation.MethodValidationExcludeFilter__BeanDefinitions;
+import org.springframework.boot.web.server.WebServerFactoryCustomizerBeanPostProcessor__BeanDefinitions;
+import org.springframework.boot.web.server.autoconfigure.ServerProperties__BeanDefinitions;
+import org.springframework.boot.web.server.autoconfigure.reactive.ReactiveWebServerConfiguration__BeanDefinitions;
+import org.springframework.boot.webflux.autoconfigure.HttpHandlerAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.webflux.autoconfigure.ReactiveMultipartAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.webflux.autoconfigure.ReactiveMultipartProperties__BeanDefinitions;
+import org.springframework.boot.webflux.autoconfigure.WebFluxAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.webflux.autoconfigure.WebFluxProperties__BeanDefinitions;
+import org.springframework.boot.webflux.autoconfigure.WebSessionIdResolverAutoConfiguration__BeanDefinitions;
+import org.springframework.boot.webflux.autoconfigure.error.ErrorWebFluxAutoConfiguration__BeanDefinitions;
+import org.springframework.context.event.DefaultEventListenerFactory__BeanDefinitions;
+import org.springframework.context.event.EventListenerMethodProcessor__BeanDefinitions;
+
+/**
+ * Register bean definitions for the bean factory.
+ */
+@Generated
+public class AppKt__BeanFactoryRegistrations {
+  /**
+   * Register the bean definitions.
+   */
+  public void registerBeanDefinitions(DefaultListableBeanFactory beanFactory) {
+    beanFactory.registerBeanDefinition("org.springframework.context.event.internalEventListenerProcessor", EventListenerMethodProcessor__BeanDefinitions.getInternalEventListenerProcessorBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.context.event.internalEventListenerFactory", DefaultEventListenerFactory__BeanDefinitions.getInternalEventListenerFactoryBeanDefinition());
+    beanFactory.registerBeanDefinition("app", App__BeanDefinitions.getAppBeanDefinition());
+    beanFactory.registerBeanDefinition("handler", Handler__BeanDefinitions.getHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("router", Router__BeanDefinitions.getRouterBeanDefinition());
+    beanFactory.registerBeanDefinition("route", Router__BeanDefinitions.getRouteBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.AutoConfigurationPackages", AutoConfigurationPackages__BeanDefinitions.BasePackages.getAutoConfigurationPackagesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.context.MessageSourceAutoConfiguration", MessageSourceAutoConfiguration__BeanDefinitions.getMessageSourceAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("resourceBasedMessageSourceConfigurer", MessageSourceAutoConfiguration__BeanDefinitions.getResourceBasedMessageSourceConfigurerBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.context.properties.ConfigurationPropertiesBindingPostProcessor", ConfigurationPropertiesBindingPostProcessor__BeanDefinitions.getConfigurationPropertiesBindingPostProcessorBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.context.internalConfigurationPropertiesBinder", ConfigurationPropertiesBinder__BeanDefinitions.ConfigurationPropertiesBinderFactory.getInternalConfigurationPropertiesBinderBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.context.properties.BoundConfigurationProperties", BoundConfigurationProperties__BeanDefinitions.getBoundConfigurationPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.context.properties.EnableConfigurationPropertiesRegistrar.methodValidationExcludeFilter", MethodValidationExcludeFilter__BeanDefinitions.getMethodValidationExcludeFilterBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.messages-org.springframework.boot.autoconfigure.context.MessageSourceProperties", MessageSourceProperties__BeanDefinitions.getMessageSourcePropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.context.PropertyPlaceholderAutoConfiguration", PropertyPlaceholderAutoConfiguration__BeanDefinitions.getPropertyPlaceholderAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("propertySourcesPlaceholderConfigurer", PropertyPlaceholderAutoConfiguration__BeanDefinitions.getPropertySourcesPlaceholderConfigurerBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JsonProblemDetailsConfiguration", JacksonAutoConfiguration__BeanDefinitions.JsonProblemDetailsConfiguration.getJsonProblemDetailsConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("problemDetailJsonMapperBuilderCustomizer", JacksonAutoConfiguration__BeanDefinitions.JsonProblemDetailsConfiguration.getProblemDetailJsonMapperBuilderCustomizerBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonJsonCustomizerConfiguration", JacksonAutoConfiguration__BeanDefinitions.JacksonJsonCustomizerConfiguration.getJacksonJsonCustomizerConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("standardJsonFactoryBuilderCustomizer", JacksonAutoConfiguration__BeanDefinitions.JacksonJsonCustomizerConfiguration.getStandardJsonFactoryBuilderCustomizerBeanDefinition());
+    beanFactory.registerBeanDefinition("standardJsonMapperBuilderCustomizer", JacksonAutoConfiguration__BeanDefinitions.JacksonJsonCustomizerConfiguration.getStandardJsonMapperBuilderCustomizerBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.jackson-org.springframework.boot.jackson.autoconfigure.JacksonProperties", JacksonProperties__BeanDefinitions.getJacksonPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration$JacksonMixinConfiguration", JacksonAutoConfiguration__BeanDefinitions.JacksonMixinConfiguration.getJacksonMixinConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("jacksonMixinModuleEntries", JacksonMixinModuleEntries__BeanDefinitions.getJacksonMixinModuleEntriesBeanDefinition());
+    beanFactory.registerBeanDefinition("jacksonMixinModule", JacksonAutoConfiguration__BeanDefinitions.JacksonMixinConfiguration.getJacksonMixinModuleBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.jackson.autoconfigure.JacksonAutoConfiguration", JacksonAutoConfiguration__BeanDefinitions.getJacksonAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("jsonComponentModule", JacksonAutoConfiguration__BeanDefinitions.getJsonComponentModuleBeanDefinition());
+    beanFactory.registerBeanDefinition("jsonFactory", JacksonAutoConfiguration__BeanDefinitions.getJsonFactoryBeanDefinition());
+    beanFactory.registerBeanDefinition("jsonMapperBuilder", JacksonAutoConfiguration__BeanDefinitions.getJsonMapperBuilderBeanDefinition());
+    beanFactory.registerBeanDefinition("jacksonJsonMapper", JacksonAutoConfiguration__BeanDefinitions.getJacksonJsonMapperBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.http.codec.autoconfigure.CodecsAutoConfiguration$DefaultCodecsConfiguration", CodecsAutoConfiguration__BeanDefinitions.DefaultCodecsConfiguration.getDefaultCodecsConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("defaultCodecCustomizer", CodecsAutoConfiguration__BeanDefinitions.DefaultCodecsConfiguration.getDefaultCodecCustomizerBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.http.codecs-org.springframework.boot.http.codec.autoconfigure.HttpCodecsProperties", HttpCodecsProperties__BeanDefinitions.getHttpCodecsPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.http.codec.autoconfigure.CodecsAutoConfiguration$JacksonJsonCodecConfiguration", CodecsAutoConfiguration__BeanDefinitions.JacksonJsonCodecConfiguration.getJacksonJsonCodecConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("jacksonCodecCustomizer", CodecsAutoConfiguration__BeanDefinitions.JacksonJsonCodecConfiguration.getJacksonCodecCustomizerBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.http.codec.autoconfigure.CodecsAutoConfiguration", CodecsAutoConfiguration__BeanDefinitions.getCodecsAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.ReactiveMultipartAutoConfiguration", ReactiveMultipartAutoConfiguration__BeanDefinitions.getReactiveMultipartAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("defaultPartHttpMessageReaderCustomizer", ReactiveMultipartAutoConfiguration__BeanDefinitions.getDefaultPartHttpMessageReaderCustomizerBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.webflux.multipart-org.springframework.boot.webflux.autoconfigure.ReactiveMultipartProperties", ReactiveMultipartProperties__BeanDefinitions.getReactiveMultipartPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.WebSessionIdResolverAutoConfiguration", WebSessionIdResolverAutoConfiguration__BeanDefinitions.getWebSessionIdResolverAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("webSessionIdResolver", WebSessionIdResolverAutoConfiguration__BeanDefinitions.getWebSessionIdResolverBeanDefinition());
+    beanFactory.registerBeanDefinition("server-org.springframework.boot.web.server.autoconfigure.ServerProperties", ServerProperties__BeanDefinitions.getServerPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.webflux-org.springframework.boot.webflux.autoconfigure.WebFluxProperties", WebFluxProperties__BeanDefinitions.getWebFluxPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.error.ErrorWebFluxAutoConfiguration", ErrorWebFluxAutoConfiguration__BeanDefinitions.getErrorWebFluxAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("errorWebExceptionHandler", ErrorWebFluxAutoConfiguration__BeanDefinitions.getErrorWebExceptionHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("errorAttributes", ErrorWebFluxAutoConfiguration__BeanDefinitions.getErrorAttributesBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.web-org.springframework.boot.autoconfigure.web.WebProperties", WebProperties__BeanDefinitions.getWebPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.WebFluxAutoConfiguration$EnableWebFluxConfiguration", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getEnableWebFluxConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("webFluxConversionService", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getWebFluxConversionServiceBeanDefinition());
+    beanFactory.registerBeanDefinition("webFluxValidator", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getWebFluxValidatorBeanDefinition());
+    beanFactory.registerBeanDefinition("localeContextResolver", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getLocaleContextResolverBeanDefinition());
+    beanFactory.registerBeanDefinition("webSessionManager", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getWebSessionManagerBeanDefinition());
+    beanFactory.registerBeanDefinition("webHandler", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getWebHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("responseStatusExceptionHandler", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getResponseStatusExceptionHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("requestMappingHandlerMapping", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getRequestMappingHandlerMappingBeanDefinition());
+    beanFactory.registerBeanDefinition("webFluxContentTypeResolver", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getWebFluxContentTypeResolverBeanDefinition());
+    beanFactory.registerBeanDefinition("webFluxApiVersionStrategy", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getWebFluxApiVersionStrategyBeanDefinition());
+    beanFactory.registerBeanDefinition("routerFunctionMapping", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getRouterFunctionMappingBeanDefinition());
+    beanFactory.registerBeanDefinition("resourceHandlerMapping", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getResourceHandlerMappingBeanDefinition());
+    beanFactory.registerBeanDefinition("resourceUrlProvider", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getResourceUrlProviderBeanDefinition());
+    beanFactory.registerBeanDefinition("requestMappingHandlerAdapter", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getRequestMappingHandlerAdapterBeanDefinition());
+    beanFactory.registerBeanDefinition("serverCodecConfigurer", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getServerCodecConfigurerBeanDefinition());
+    beanFactory.registerBeanDefinition("webFluxAdapterRegistry", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getWebFluxAdapterRegistryBeanDefinition());
+    beanFactory.registerBeanDefinition("handlerFunctionAdapter", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getHandlerFunctionAdapterBeanDefinition());
+    beanFactory.registerBeanDefinition("simpleHandlerAdapter", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getSimpleHandlerAdapterBeanDefinition());
+    beanFactory.registerBeanDefinition("webFluxWebSocketHandlerAdapter", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getWebFluxWebSocketHandlerAdapterBeanDefinition());
+    beanFactory.registerBeanDefinition("responseEntityResultHandler", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getResponseEntityResultHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("responseBodyResultHandler", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getResponseBodyResultHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("viewResolutionResultHandler", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getViewResolutionResultHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("serverResponseResultHandler", WebFluxAutoConfiguration__BeanDefinitions.EnableWebFluxConfiguration.getServerResponseResultHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.WebFluxAutoConfiguration$WebFluxConfig", WebFluxAutoConfiguration__BeanDefinitions.WebFluxConfig.getWebFluxConfigBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.WebFluxAutoConfiguration$WelcomePageConfiguration", WebFluxAutoConfiguration__BeanDefinitions.WelcomePageConfiguration.getWelcomePageConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("welcomePageRouterFunctionMapping", WebFluxAutoConfiguration__BeanDefinitions.WelcomePageConfiguration.getWelcomePageRouterFunctionMappingBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.WebFluxAutoConfiguration", WebFluxAutoConfiguration__BeanDefinitions.getWebFluxAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.HttpHandlerAutoConfiguration$AnnotationConfig", HttpHandlerAutoConfiguration__BeanDefinitions.AnnotationConfig.getAnnotationConfigBeanDefinition());
+    beanFactory.registerBeanDefinition("httpHandler", HttpHandlerAutoConfiguration__BeanDefinitions.AnnotationConfig.getHttpHandlerBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.webflux.autoconfigure.HttpHandlerAutoConfiguration", HttpHandlerAutoConfiguration__BeanDefinitions.getHttpHandlerAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.aop.AopAutoConfiguration$ClassProxyingConfiguration", AopAutoConfiguration__BeanDefinitions.ClassProxyingConfiguration.getClassProxyingConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("forceAutoProxyCreatorToUseClassProxying", AopAutoConfiguration__BeanDefinitions.ClassProxyingConfiguration.getForceAutoProxyCreatorToUseClassProxyingBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.aop.AopAutoConfiguration", AopAutoConfiguration__BeanDefinitions.getAopAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.availability.ApplicationAvailabilityAutoConfiguration", ApplicationAvailabilityAutoConfiguration__BeanDefinitions.getApplicationAvailabilityAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("applicationAvailability", ApplicationAvailabilityAutoConfiguration__BeanDefinitions.getApplicationAvailabilityBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration", ConfigurationPropertiesAutoConfiguration__BeanDefinitions.getConfigurationPropertiesAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.context.LifecycleAutoConfiguration", LifecycleAutoConfiguration__BeanDefinitions.getLifecycleAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("lifecycleProcessor", LifecycleAutoConfiguration__BeanDefinitions.getLifecycleProcessorBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.lifecycle-org.springframework.boot.autoconfigure.context.LifecycleProperties", LifecycleProperties__BeanDefinitions.getLifecyclePropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.info.ProjectInfoAutoConfiguration", ProjectInfoAutoConfiguration__BeanDefinitions.getProjectInfoAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.info-org.springframework.boot.autoconfigure.info.ProjectInfoProperties", ProjectInfoProperties__BeanDefinitions.getProjectInfoPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.ssl.SslAutoConfiguration", SslAutoConfiguration__BeanDefinitions.getSslAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("fileWatcher", SslAutoConfiguration__BeanDefinitions.getFileWatcherBeanDefinition());
+    beanFactory.registerBeanDefinition("sslPropertiesSslBundleRegistrar", SslAutoConfiguration__BeanDefinitions.getSslPropertiesSslBundleRegistrarBeanDefinition());
+    beanFactory.registerBeanDefinition("sslBundleRegistry", SslAutoConfiguration__BeanDefinitions.getSslBundleRegistryBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.ssl-org.springframework.boot.autoconfigure.ssl.SslProperties", SslProperties__BeanDefinitions.getSslPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$ThreadPoolTaskExecutorBuilderConfiguration", TaskExecutorConfigurations__BeanDefinitions.ThreadPoolTaskExecutorBuilderConfiguration.getThreadPoolTaskExecutorBuilderConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("threadPoolTaskExecutorBuilder", TaskExecutorConfigurations__BeanDefinitions.ThreadPoolTaskExecutorBuilderConfiguration.getThreadPoolTaskExecutorBuilderBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$SimpleAsyncTaskExecutorBuilderConfiguration", TaskExecutorConfigurations__BeanDefinitions.SimpleAsyncTaskExecutorBuilderConfiguration.getSimpleAsyncTaskExecutorBuilderConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("simpleAsyncTaskExecutorBuilder", TaskExecutorConfigurations__BeanDefinitions.SimpleAsyncTaskExecutorBuilderConfiguration.getSimpleAsyncTaskExecutorBuilderBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$AsyncConfigurerConfiguration", TaskExecutorConfigurations__BeanDefinitions.AsyncConfigurerConfiguration.getAsyncConfigurerConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("applicationTaskExecutorAsyncConfigurer", TaskExecutorConfigurations__BeanDefinitions.AsyncConfigurerConfiguration.getApplicationTaskExecutorAsyncConfigurerBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$TaskExecutorConfiguration", TaskExecutorConfigurations__BeanDefinitions.TaskExecutorConfiguration.getTaskExecutorConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("applicationTaskExecutor", TaskExecutorConfigurations__BeanDefinitions.TaskExecutorConfiguration.getApplicationTaskExecutorBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskExecutorConfigurations$BootstrapExecutorConfiguration", TaskExecutorConfigurations__BeanDefinitions.BootstrapExecutorConfiguration.getBootstrapExecutorConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("bootstrapExecutorAliasPostProcessor", TaskExecutorConfigurations__BeanDefinitions.BootstrapExecutorConfiguration.getBootstrapExecutorAliasPostProcessorBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskExecutionAutoConfiguration", TaskExecutionAutoConfiguration__BeanDefinitions.getTaskExecutionAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.task.execution-org.springframework.boot.autoconfigure.task.TaskExecutionProperties", TaskExecutionProperties__BeanDefinitions.getTaskExecutionPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$ThreadPoolTaskSchedulerBuilderConfiguration", TaskSchedulingConfigurations__BeanDefinitions.ThreadPoolTaskSchedulerBuilderConfiguration.getThreadPoolTaskSchedulerBuilderConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("threadPoolTaskSchedulerBuilder", TaskSchedulingConfigurations__BeanDefinitions.ThreadPoolTaskSchedulerBuilderConfiguration.getThreadPoolTaskSchedulerBuilderBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskSchedulingConfigurations$SimpleAsyncTaskSchedulerBuilderConfiguration", TaskSchedulingConfigurations__BeanDefinitions.SimpleAsyncTaskSchedulerBuilderConfiguration.getSimpleAsyncTaskSchedulerBuilderConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("simpleAsyncTaskSchedulerBuilder", TaskSchedulingConfigurations__BeanDefinitions.SimpleAsyncTaskSchedulerBuilderConfiguration.getSimpleAsyncTaskSchedulerBuilderBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.autoconfigure.task.TaskSchedulingAutoConfiguration", TaskSchedulingAutoConfiguration__BeanDefinitions.getTaskSchedulingAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.task.scheduling-org.springframework.boot.autoconfigure.task.TaskSchedulingProperties", TaskSchedulingProperties__BeanDefinitions.getTaskSchedulingPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.netty.autoconfigure.NettyAutoConfiguration", NettyAutoConfiguration__BeanDefinitions.getNettyAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("nettyAutoConfigurationLazyInitializationExcludeFilter", NettyAutoConfiguration__BeanDefinitions.getNettyAutoConfigurationLazyInitializationExcludeFilterBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.netty-org.springframework.boot.netty.autoconfigure.NettyProperties", NettyProperties__BeanDefinitions.getNettyPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.reactor.autoconfigure.ReactorAutoConfiguration", ReactorAutoConfiguration__BeanDefinitions.getReactorAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("reactorAutoConfigurationLazyInitializationExcludeFilter", ReactorAutoConfiguration__BeanDefinitions.getReactorAutoConfigurationLazyInitializationExcludeFilterBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.reactor-org.springframework.boot.reactor.autoconfigure.ReactorProperties", ReactorProperties__BeanDefinitions.getReactorPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.web.server.autoconfigure.reactive.ReactiveWebServerConfiguration", ReactiveWebServerConfiguration__BeanDefinitions.getReactiveWebServerConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("reactiveWebServerFactoryCustomizer", ReactiveWebServerConfiguration__BeanDefinitions.getReactiveWebServerFactoryCustomizerBeanDefinition());
+    beanFactory.registerBeanDefinition("webServerFactoryCustomizerBeanPostProcessor", WebServerFactoryCustomizerBeanPostProcessor__BeanDefinitions.getWebServerFactoryCustomizerBeanPostProcessorBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.reactor.netty.autoconfigure.ReactorNettyConfigurations$ReactorResourceFactoryConfiguration", ReactorNettyConfigurations__BeanDefinitions.ReactorResourceFactoryConfiguration.getReactorResourceFactoryConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("reactorResourceFactory", ReactorNettyConfigurations__BeanDefinitions.ReactorResourceFactoryConfiguration.getReactorResourceFactoryBeanDefinition());
+    beanFactory.registerBeanDefinition("spring.reactor.netty-org.springframework.boot.reactor.netty.autoconfigure.ReactorNettyProperties", ReactorNettyProperties__BeanDefinitions.getReactorNettyPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.boot.reactor.netty.autoconfigure.NettyReactiveWebServerAutoConfiguration", NettyReactiveWebServerAutoConfiguration__BeanDefinitions.getNettyReactiveWebServerAutoConfigurationBeanDefinition());
+    beanFactory.registerBeanDefinition("nettyReactiveWebServerFactory", NettyReactiveWebServerAutoConfiguration__BeanDefinitions.getNettyReactiveWebServerFactoryBeanDefinition());
+    beanFactory.registerBeanDefinition("nettyWebServerFactoryCustomizer", NettyReactiveWebServerAutoConfiguration__BeanDefinitions.getNettyWebServerFactoryCustomizerBeanDefinition());
+    beanFactory.registerBeanDefinition("server.netty-org.springframework.boot.reactor.netty.autoconfigure.NettyServerProperties", NettyServerProperties__BeanDefinitions.getNettyServerPropertiesBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.aop.config.internalAutoProxyCreator", InfrastructureAdvisorAutoProxyCreator__BeanDefinitions.getInternalAutoProxyCreatorBeanDefinition());
+    beanFactory.registerBeanDefinition("org.springframework.aop.framework.autoproxy.defaultProxyConfig", ProxyConfig__BeanDefinitions.getDefaultProxyConfigBeanDefinition());
+  }
+
+  /**
+   * Register the aliases.
+   */
+  public void registerAliases(DefaultListableBeanFactory beanFactory) {
+    beanFactory.registerAlias("applicationTaskExecutor", "bootstrapExecutor");
+  }
+}

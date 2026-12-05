@@ -10,5 +10,5 @@ fun main() {
     val start = System.nanoTime()
     router().asServer(ApacheServer(8080)).start()
     val end = System.nanoTime()
-    LOGGER.info("App started in ${(end - start) / 1000000}ms")
+    LOGGER.info { "App started in ${(end - start) / 1000000}ms" }
 }
