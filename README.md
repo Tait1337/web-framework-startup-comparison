@@ -40,14 +40,16 @@
 
 | Framework | Runtime | Status | Build | Artifact | Startup median | Startup P95 | Memory median | HTTP avg | HTTP P95 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| Http4k | jvm | success | 57009 ms | 10.30 MB | 875 ms | 951 ms | 131.62 MB | 1.308 ms | 1.758 ms |
-| Http4k | native | success | 91466 ms | 36.50 MB | 17 ms | 17 ms | 51.91 MB | 0.210 ms | 0.252 ms |
-| Ktor | jvm | success | 49856 ms | 15.71 MB | 600 ms | 639 ms | 109.66 MB | 1.529 ms | 2.524 ms |
-| Ktor | native | success | 171268 ms | 48.00 MB | 12 ms | 25 ms | 41.34 MB | 0.637 ms | 0.748 ms |
-| Quarkus | jvm | success | 74021 ms | 17.64 MB | 938 ms | 1049 ms | 118.36 MB | 1.305 ms | 1.706 ms |
-| Quarkus | native | success | 213429 ms | 47.25 MB | 39 ms | 41 ms | 48.88 MB | 0.395 ms | 0.455 ms |
-| Spring | jvm | success | 82635 ms | 43.46 MB | 2704 ms | 3292 ms | 221.15 MB | 1.674 ms | 2.213 ms |
-| Spring | native | success | 171814 ms | 129.69 MB | 55 ms | 57 ms | 117.46 MB | 0.249 ms | 0.283 ms |
+| Http4k | jvm | success | 48728 ms | 10.40 MB | 845 ms | 889 ms | 111.71 MB | 0.894 ms | 1.098 ms |
+| Http4k | native | success | 125216 ms | 36.63 MB | 24 ms | 28 ms | 52.32 MB | 0.395 ms | 0.497 ms |
+| Ktor | jvm | success | 48853 ms | 15.73 MB | 658 ms | 662 ms | 108.11 MB | 1.621 ms | 2.024 ms |
+| Ktor | native | success | 166455 ms | 48.00 MB | 15 ms | 34 ms | 41.20 MB | 0.513 ms | 0.612 ms |
+| Quarkus | jvm | success | 50170 ms | 19.03 MB | 638 ms | 808 ms | 122.73 MB | 0.909 ms | 1.185 ms |
+| Quarkus | native | failed | **FAILED** | **FAILED** | **FAILED** | **FAILED** | **FAILED** | **FAILED** | **FAILED** |
+| Spring | jvm | success | 65261 ms | 44.60 MB | 2405 ms | 2724 ms | 201.39 MB | 2.158 ms | 2.699 ms |
+| Spring | native | success | 232517 ms | 135.19 MB | 79 ms | 90 ms | 120.37 MB | 0.475 ms | 0.869 ms |
+
+Benchmark run: [#43](https://github.com/Tait1337/web-framework-startup-comparison/actions/runs/47525853161) on commit `70b788c`; the Quarkus native build failed, so that row has no measurements.
 
  ## Sample Applications
 
