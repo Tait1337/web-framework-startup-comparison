@@ -8,7 +8,10 @@ JSON Serializer: JSON-B, but you can switch to: Jackson
 
 ## Build with Gradle
 ```
-./gradlew build "-Dquarkus.package.type=native" "-Dquarkus.native.container-build=true" "-Dquarkus.native.builder-image=quay.io/quarkus/ubi-quarkus-native-image:22.1.0-java17"
+./gradlew build \
+  -Dquarkus.native.enabled=true \
+  -Dquarkus.package.jar.enabled=false \
+  -Dquarkus.native.container-build=true
 docker build -f src/main/docker/Dockerfile.native-micro -t quarkus:0.0.1-SNAPSHOT .
 ```
 ## Run via JVM

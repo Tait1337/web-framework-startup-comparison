@@ -40,14 +40,16 @@
 
 | Framework | Runtime | Status | Build | Artifact | Startup median | Startup P95 | Memory median | HTTP avg | HTTP P95 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
-| Http4k | jvm | success | 57009 ms | 10.30 MB | 875 ms | 951 ms | 131.62 MB | 1.308 ms | 1.758 ms |
-| Http4k | native | success | 91466 ms | 36.50 MB | 17 ms | 17 ms | 51.91 MB | 0.210 ms | 0.252 ms |
-| Ktor | jvm | success | 49856 ms | 15.71 MB | 600 ms | 639 ms | 109.66 MB | 1.529 ms | 2.524 ms |
-| Ktor | native | success | 171268 ms | 48.00 MB | 12 ms | 25 ms | 41.34 MB | 0.637 ms | 0.748 ms |
-| Quarkus | jvm | success | 74021 ms | 17.64 MB | 938 ms | 1049 ms | 118.36 MB | 1.305 ms | 1.706 ms |
-| Quarkus | native | success | 213429 ms | 47.25 MB | 39 ms | 41 ms | 48.88 MB | 0.395 ms | 0.455 ms |
-| Spring | jvm | success | 82635 ms | 43.46 MB | 2704 ms | 3292 ms | 221.15 MB | 1.674 ms | 2.213 ms |
-| Spring | native | success | 171814 ms | 129.69 MB | 55 ms | 57 ms | 117.46 MB | 0.249 ms | 0.283 ms |
+| Http4k | jvm | success | 48573 ms | 10.40 MB | 833 ms | 908 ms | 110.91 MB | 1.021 ms | 1.432 ms |
+| Http4k | native | success | 129046 ms | 36.63 MB | 27 ms | 42 ms | 52.52 MB | 0.299 ms | 0.344 ms |
+| Ktor | jvm | success | 56611 ms | 15.73 MB | 833 ms | 854 ms | 107.80 MB | 1.922 ms | 2.658 ms |
+| Ktor | native | success | 93508 ms | 48.00 MB | 10 ms | 25 ms | 41.55 MB | 0.304 ms | 0.346 ms |
+| Quarkus | jvm | success | 57265 ms | 21.16 MB | 966 ms | 1254 ms | 130.70 MB | 1.782 ms | 2.157 ms |
+| Quarkus | native | success | 216780 ms | 56.63 MB | 32 ms | 46 ms | 55.23 MB | 0.383 ms | 0.455 ms |
+| Spring | jvm | success | 74341 ms | 44.60 MB | 3039 ms | 3293 ms | 199.40 MB | 1.899 ms | 2.481 ms |
+| Spring | native | success | 296651 ms | 135.19 MB | 85 ms | 97 ms | 120.86 MB | 0.379 ms | 0.455 ms |
+
+Benchmark run: [#44](https://github.com/Tait1337/web-framework-startup-comparison/actions/runs/47527606112) on commit `4e641f4`.
 
  ## Sample Applications
 
