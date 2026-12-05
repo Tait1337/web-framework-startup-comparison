@@ -18,6 +18,7 @@ dependencies {
 	implementation(enforcedPlatform("io.quarkus.platform:quarkus-bom:4.0.1"))
 	implementation("io.quarkus:quarkus-arc")
 	implementation("io.quarkus:quarkus-rest")
+	implementation("io.quarkus:quarkus-rest-jackson")
 	implementation("jakarta.ws.rs:jakarta.ws.rs-api:4.0.0")
 	implementation("jakarta.inject:jakarta.inject-api:2.0.1")
 }
